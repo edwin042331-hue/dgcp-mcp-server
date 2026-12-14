@@ -122,6 +122,10 @@ Las pruebas unitarias simulan `fetch` y el reloj: no dependen de la red ni de la
 
 Guía de contribución: [CONTRIBUTING.md](CONTRIBUTING.md). Cambios por versión: [CHANGELOG.md](CHANGELOG.md).
 
+## Autoría
+
+Soy Edwin Villa ([@edwin042331-hue](https://github.com/edwin042331-hue)), autor y mantenedor de este proyecto. Los commits que GitHub muestra a nombre de `thhorking` también son míos: esa es mi cuenta del trabajo y salieron así porque tenía Git configurado con el correo laboral. Conservo el historial tal como se hizo.
+
 ## Licencia y aviso
 
 MIT. Iniciativa independiente de transparencia con datos públicos; no está afiliada a la DGCP. Los análisis, cálculos y borradores son asistencia técnica automatizada: no sustituyen el pliego de condiciones, las decisiones de los comités de contrataciones ni la asesoría legal.
